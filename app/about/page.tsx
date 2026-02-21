@@ -26,57 +26,57 @@ export default function AboutPage() {
     return (
         <div>
             {/* Hero */}
-            <div className="bg-[#111827] py-20 relative overflow-hidden">
+            <div className="bg-[#111827] py-20 relative overflow-hidden flex flex-col items-center">
                 <div className="absolute inset-0 grid-bg opacity-40" />
-                <div className="relative max-w-7xl mx-auto container-padding text-center">
-                    <p className="text-[#06B6D4] text-sm font-semibold uppercase tracking-widest mb-4">Our Story</p>
-                    <h1 className="text-3xl sm:text-5xl font-bold text-white mb-6">
+                <div className="relative max-w-7xl w-full mx-auto container-padding flex flex-col items-center text-center">
+                    <p className="text-[#06B6D4] text-sm font-semibold uppercase tracking-widest mb-4 w-full text-center">Our Story</p>
+                    <h1 className="text-3xl sm:text-5xl font-bold text-white mb-6 w-full text-center">
                         Engineering the future,<br />
                         <span className="gradient-text">one product at a time.</span>
                     </h1>
-                    <p className="text-[#D1D5DB] text-lg max-w-2xl mx-auto">
+                    <p className="text-[#D1D5DB] text-lg max-w-2xl mx-auto w-full text-center">
                         Founded in 2019 in Lahore, Pakistan — NexaForge has grown from a 3-person startup into a globally recognized software engineering firm.
                     </p>
                 </div>
             </div>
 
             {/* Story */}
-            <div className="bg-[#0B0F19] py-20">
-                <div className="max-w-4xl mx-auto container-padding">
-                    <div className="prose prose-invert max-w-none">
-                        <div className="bg-[#1F2937] border border-white/5 rounded-2xl p-8 mb-12">
-                            <h2 className="text-2xl font-bold text-white mb-4">How We Started</h2>
-                            <p className="text-[#D1D5DB] leading-relaxed mb-4">
+            <div className="bg-[#0B0F19] py-20 w-full flex flex-col items-center">
+                <div className="w-full max-w-5xl mx-auto container-padding flex flex-col items-center">
+                    <div className="w-full flex flex-col items-center py-20">
+                        <div className="bg-[#1F2937] border border-white/5 rounded-2xl p-8 sm:p-12 mb-12 max-w-3xl w-full flex flex-col items-center text-center shadow-2xl">
+                            <h2 className="text-3xl font-bold text-white mb-6">How We Started</h2>
+                            <p className="text-[#D1D5DB] text-lg leading-relaxed mb-6 w-full text-left">
                                 NexaForge was born from a simple frustration: too many software agencies overpromised and underdelivered. Our founders — senior engineers from top-tier tech companies — wanted to prove that software consultancies could operate at the highest standards of engineering while remaining lean, honest, and deeply client-focused.
                             </p>
-                            <p className="text-[#D1D5DB] leading-relaxed">
+                            <p className="text-[#D1D5DB] text-lg leading-relaxed w-full text-center">
                                 What started as a 3-person team taking freelance projects grew into a structured engineering firm — earning clients from the UK, US, UAE, and beyond through referrals and a proven track record of on-time, on-budget delivery.
                             </p>
                         </div>
                     </div>
 
                     {/* Stats */}
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-16">
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 w-full max-w-4xl mb-16">
                         {[
                             { value: "2019", label: "Founded" },
                             { value: "50+", label: "Projects" },
                             { value: "20+", label: "Countries" },
                             { value: "98%", label: "Satisfaction" },
                         ].map((s) => (
-                            <div key={s.label} className="bg-[#1F2937] border border-white/5 rounded-xl p-5 text-center">
-                                <div className="text-2xl font-bold gradient-text mb-1">{s.value}</div>
-                                <div className="text-[#6B7280] text-sm">{s.label}</div>
+                            <div key={s.label} className="bg-[#1F2937] border border-white/5 rounded-2xl p-6 text-center shadow-lg hover:scale-[1.02] transition-transform">
+                                <div className="text-3xl font-bold gradient-text mb-2">{s.value}</div>
+                                <div className="text-[#9CA3AF] font-medium">{s.label}</div>
                             </div>
                         ))}
                     </div>
                 </div>
 
                 {/* Values */}
-                <div className="max-w-7xl mx-auto container-padding mb-20">
-                    <h2 className="text-3xl font-bold text-white text-center mb-12">
+                <div className="max-w-7xl w-full mx-auto container-padding mb-20 flex flex-col items-center">
+                    <h2 className="text-3xl font-bold text-white text-center mb-12 w-full">
                         Our <span className="gradient-text">Core Values</span>
                     </h2>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
                         {values.map((v) => (
                             <div key={v.title} className="bg-[#1F2937] border border-white/5 rounded-2xl p-6 card-hover group text-center">
                                 <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#2563EB]/20 to-[#06B6D4]/20 border border-[#2563EB]/20 flex items-center justify-center text-[#06B6D4] mx-auto mb-4 group-hover:scale-110 transition-transform">
@@ -90,14 +90,14 @@ export default function AboutPage() {
                 </div>
 
                 {/* Team */}
-                <div className="max-w-7xl mx-auto container-padding">
-                    <h2 className="text-3xl font-bold text-white text-center mb-12">
+                <div className="max-w-7xl w-full mx-auto container-padding flex flex-col items-center">
+                    <h2 className="text-3xl font-bold text-white text-center mb-12 w-full">
                         Meet the <span className="gradient-text">Leadership Team</span>
                     </h2>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
                         {team.map((member) => (
-                            <div key={member.name} className="bg-[#1F2937] border border-white/5 rounded-2xl p-6 card-hover group">
-                                <div className="flex items-center gap-4 mb-4">
+                            <div key={member.name} className="bg-[#1F2937] border border-white/5 rounded-2xl p-6 card-hover group flex flex-col items-center text-center">
+                                <div className="flex flex-col items-center gap-4 mb-4">
                                     <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#2563EB] to-[#06B6D4] flex items-center justify-center text-white text-xl font-bold group-hover:scale-110 transition-transform">
                                         {member.initial}
                                     </div>

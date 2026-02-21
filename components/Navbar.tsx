@@ -40,8 +40,8 @@ export default function Navbar() {
                             <Code2 className="w-5 h-5 text-white" />
                         </div>
                         <span className="text-xl font-bold">
-                            <span className="text-white">Nexa</span>
-                            <span className="gradient-text">Forge</span>
+                            <span className="text-white">Software </span>
+                            <span className="gradient-text">House</span>
                         </span>
                     </Link>
 

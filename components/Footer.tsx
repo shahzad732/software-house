@@ -33,8 +33,8 @@ export default function Footer() {
                                 <Code2 className="w-5 h-5 text-white" />
                             </div>
                             <span className="text-xl font-bold">
-                                <span className="text-white">Nexa</span>
-                                <span className="gradient-text">Forge</span>
+                                <span className="text-white">Software </span>
+                                <span className="gradient-text">House</span>
                             </span>
                         </Link>
                         <p className="text-[#6B7280] text-sm leading-relaxed max-w-sm mb-6">
@@ -96,7 +96,7 @@ export default function Footer() {
                 {/* Bottom Bar */}
                 <div className="border-t border-white/5 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <p className="text-[#6B7280] text-sm">
-                        © {new Date().getFullYear()} NexaForge. All rights reserved.
+                        © {new Date().getFullYear()} Software House. All rights reserved.
                     </p>
                     <div className="flex items-center gap-6 text-sm text-[#6B7280]">
                         <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
